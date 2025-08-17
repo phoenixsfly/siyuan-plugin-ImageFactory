@@ -38,7 +38,8 @@ export default defineConfig({
                 { src: "./README*.md", dest: "./" },
                 { src: "./plugin.json", dest: "./" },
                 { src: "./preview.png", dest: "./" },
-                { src: "./icon.png", dest: "./" }
+                { src: "./icon.png", dest: "./" },
+                { src: "./node_modules/@imagemagick/magick-wasm/dist/*.wasm", dest: "./" },
             ],
         }),
 
@@ -48,7 +49,14 @@ export default defineConfig({
         "process.env.DEV_MODE": JSON.stringify(isDev),
         "process.env.NODE_ENV": JSON.stringify(env.NODE_ENV)
     },
-
+    worker: {
+        format: 'es', 
+        rollupOptions: {
+            output: {
+                entryFileNames: '[name].js',
+            },
+        }
+    },
     build: {
         outDir: outputDir,
         emptyOutDir: false,

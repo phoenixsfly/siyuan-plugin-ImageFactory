@@ -21,12 +21,12 @@
     "desktop-window"
   ],
   "displayName": {
-    "en_US": "Plugin sample with vite and svelte",
-    "zh_CN": "插件样例 vite + svelte 版"
+    "en_US": "Image  Factory",
+    "zh_CN": "图片工厂"
   },
   "description": {
-    "en_US": "SiYuan plugin sample with vite and svelte",
-    "zh_CN": "使用 vite 和 svelte 开发的思源插件样例"
+    "en_US": "A plugin for converting image formats and reducing file size.",
+    "zh_CN": "一个用于转换图片格式和压缩图片的插件"
   },
   "readme": {
     "en_US": "README.md",
@@ -39,7 +39,7 @@
   },
   "keywords": [
     "plugin",
-    "sample",
-    "插件样例"
+    "image",
+    "compression"
   ]
 }
